@@ -5,6 +5,10 @@
     {
       "AbsoluteMoniker": "D:0:0:{2117CEB7-4B63-34E8-2BB2-4299DDE57640}|PendahuluanModul5_103082400025\\PendahuluanModul5_103082400025.csproj|c:\\users\\langga\\documents\\dokumen\\kuliah\\sem 4\\konstruksi perangkat lunak (nie)\\modul 5\\pendahuluanmodul5_103082400025\\pendahuluanmodul5_103082400025\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2117CEB7-4B63-34E8-2BB2-4299DDE57640}|PendahuluanModul5_103082400025\\PendahuluanModul5_103082400025.csproj|solutionrelative:pendahuluanmodul5_103082400025\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2117CEB7-4B63-34E8-2BB2-4299DDE57640}|PendahuluanModul5_103082400025\\PendahuluanModul5_103082400025.csproj|c:\\users\\langga\\documents\\dokumen\\kuliah\\sem 4\\konstruksi perangkat lunak (nie)\\modul 5\\pendahuluanmodul5_103082400025\\pendahuluanmodul5_103082400025\\halogeneric.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2117CEB7-4B63-34E8-2BB2-4299DDE57640}|PendahuluanModul5_103082400025\\PendahuluanModul5_103082400025.csproj|solutionrelative:pendahuluanmodul5_103082400025\\halogeneric.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,8 +18,20 @@
       "DocumentGroups": [
         {
           "DockedWidth": 295,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HaloGeneric.cs",
+              "DocumentMoniker": "C:\\Users\\Langga\\Documents\\Dokumen\\Kuliah\\Sem 4\\Konstruksi Perangkat Lunak (NIE)\\Modul 5\\PendahuluanModul5_103082400025\\PendahuluanModul5_103082400025\\HaloGeneric.cs",
+              "RelativeDocumentMoniker": "PendahuluanModul5_103082400025\\HaloGeneric.cs",
+              "ToolTip": "C:\\Users\\Langga\\Documents\\Dokumen\\Kuliah\\Sem 4\\Konstruksi Perangkat Lunak (NIE)\\Modul 5\\PendahuluanModul5_103082400025\\PendahuluanModul5_103082400025\\HaloGeneric.cs",
+              "RelativeToolTip": "PendahuluanModul5_103082400025\\HaloGeneric.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T14:02:39.001Z"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -24,9 +40,9 @@
               "RelativeDocumentMoniker": "PendahuluanModul5_103082400025\\Program.cs",
               "ToolTip": "C:\\Users\\Langga\\Documents\\Dokumen\\Kuliah\\Sem 4\\Konstruksi Perangkat Lunak (NIE)\\Modul 5\\PendahuluanModul5_103082400025\\PendahuluanModul5_103082400025\\Program.cs",
               "RelativeToolTip": "PendahuluanModul5_103082400025\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAEAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-25T13:45:21.046Z",
+              "WhenOpened": "2026-03-25T14:02:39.027Z",
               "EditorCaption": ""
             }
           ]

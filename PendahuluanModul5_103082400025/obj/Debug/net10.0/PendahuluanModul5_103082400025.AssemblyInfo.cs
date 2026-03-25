@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PendahuluanModul5_103082400025")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fb27bf5583dfe7e0d0248817bc268f0a70772cdb")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a3fbba186c9b3d98e95ce4fee060898a19bbb420")]
 [assembly: System.Reflection.AssemblyProductAttribute("PendahuluanModul5_103082400025")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PendahuluanModul5_103082400025")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
